@@ -1,0 +1,19 @@
+name: Meteorology content correction / 気象教材の訂正
+description: Report a potential scientific or pedagogical issue.
+title: '[Content] '
+body:
+  - type: input
+    attributes:
+      label: Lesson or lab / 科目・実験
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Problem and suggested correction / 問題点・修正案
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: References and assumptions / 参考資料・前提
+    validations:
+      required: true

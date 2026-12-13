@@ -1,0 +1,9 @@
+name: Feature request / 機能要望
+description: Suggest an educational or accessibility improvement.
+title: '[Feature] '
+body:
+  - type: textarea
+    attributes:
+      label: Need and proposed improvement / 課題・改善案
+    validations:
+      required: true

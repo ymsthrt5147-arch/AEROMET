@@ -8,6 +8,8 @@
 
 [検証状況](https://github.com/ymsthrt5147-arch/AEROMET/actions/workflows/ci.yml) · [English](README.md) · [保守方針](docs/MAINTENANCE.md)
 
+[ブラウザで使う](https://ymsthrt5147-arch.github.io/AEROMET/) · [リリース一覧](https://github.com/ymsthrt5147-arch/AEROMET/releases) · [検証記録](docs/VERIFICATION.md)
+
 ## 学習できる内容
 
 - 4段階・46科目の日本語カリキュラム（基礎原理、航空気象、複合現象、統合読解）
@@ -27,5 +29,7 @@
 [貢献方法](CONTRIBUTING.md) · [変更履歴](CHANGELOG.md) · [ロードマップ](docs/ROADMAP.md) · [モデルの限界](docs/MODEL_LIMITATIONS.md) · [参考資料](docs/REFERENCES.md)
 
 `python tests/check_source.py` で静的検査（Node.js 22以上）、`python -m pip install -r tests/requirements.txt`、`python -m playwright install chromium`、`python tests/smoke.py` でブラウザ検査を行います。
+
+[検証記録](docs/VERIFICATION.md)には、成功したCI実行と対象コミット、公開デモで確認した操作、未検証の範囲を記載しています。
 
 本プロジェクト独自のコード・解説・模式図を[MITライセンス](LICENSE)で提供します。リンク先の外部資料には各提供元の規約が適用されます。新規公開のリポジトリであり、外部利用者数や長期の公開保守実績を主張するものではありません。

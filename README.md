@@ -4,6 +4,8 @@ A browser-based aviation meteorology education project, developed to make atmosp
 
 [日本語](README.ja.md) · [Contributing](CONTRIBUTING.md) · [Model limitations](docs/MODEL_LIMITATIONS.md) · [Source provenance](SOURCE.md) · [Maintainer plan](docs/MAINTENANCE.md)
 
+[Try the browser demo](https://ymsthrt5147-arch.github.io/AEROMET/) · [Releases](https://github.com/ymsthrt5147-arch/AEROMET/releases) · [Verification record](docs/VERIFICATION.md)
+
 [![AEROMET checks](https://github.com/ymsthrt5147-arch/AEROMET/actions/workflows/ci.yml/badge.svg)](https://github.com/ymsthrt5147-arch/AEROMET/actions/workflows/ci.yml)
 
 > Educational software only. **Not for real-world flight planning, dispatch, flight decisions, or weather prediction.** All included sample weather is fictional. No official endorsement or certification is claimed.
@@ -37,6 +39,8 @@ Weather knowledge for aviation requires connecting several physical mechanisms, 
 Version **0.76-oss.2** is based on the existing v0.76 learning edition. It is maintained by [ymsthrt5147-arch](https://github.com/ymsthrt5147-arch). See [source provenance](SOURCE.md), the [changelog](CHANGELOG.md), and the [roadmap](docs/ROADMAP.md). This is a new public repository; no external adoption or long-running public maintenance history is claimed. Contributions, corrections to meteorological content, accessibility reports, and test cases are welcome.
 
 Run the static JavaScript/structure checks with `python tests/check_source.py` (Node.js 22 or newer). For browser smoke tests, install Playwright with `python -m pip install -r tests/requirements.txt`, run `python -m playwright install chromium`, then `python tests/smoke.py`. The CI workflow runs these checks on pushes and pull requests.
+
+The [verification record](docs/VERIFICATION.md) links the successful CI run and tested commit, records the published demo checks, and explains the remaining test limitations.
 
 ## License and references
 

@@ -1,0 +1,19 @@
+name: Bug report / 不具合報告
+description: Report an error in a feature or visualization.
+title: '[Bug] '
+body:
+  - type: input
+    attributes:
+      label: Version and browser / バージョン・ブラウザ
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Steps and expected behavior / 再現手順・期待動作
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Observed behavior / 実際の動作
+    validations:
+      required: true
